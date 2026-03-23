@@ -1,4 +1,20 @@
-## Hi there 👋
+# Hi, I'm Sarath 👋  
+
+ AI/ML Engineer | Generative AI | MLOps  
+
+##  Skills
+- Machine Learning, Deep Learning  
+- LLMs, RAG, LangChain  
+- Flask, FastAPI  
+- Azure, CI/CD  
+
+##  Projects
+- RAG Chatbot (LLM)
+- MLOps Pipeline
+- Real-Time ML API  
+
+##  Contact
+sarath72990@gmail.com
 
 <!--
 **sarath-ml/sarath-ml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
